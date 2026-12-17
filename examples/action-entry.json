@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1.0",
+  "status": "DRAFT",
+  "action_id": "fixture_motion",
+  "definition": "SYNTHETIC_FIXTURE: a demonstration label for schema validation.",
+  "inclusion_criteria": [
+    "Use only synthetic sample movements."
+  ],
+  "exclusion_criteria": [
+    "Exclude observed human and robot data."
+  ],
+  "aliases": [
+    {
+      "dataset_id": "SYNTHETIC_FIXTURE",
+      "label": "mock motion"
+    }
+  ]
+}

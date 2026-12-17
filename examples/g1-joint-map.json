@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "status": "DRAFT",
+  "robot_model": "Unitree G1",
+  "robot_configuration_id": "SYNTHETIC_FIXTURE",
+  "joint_schema_id": "fixture-v1",
+  "urdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "source_schema_id": "fixture-stream",
+  "joint_ids_in_order": [
+    "fixture_a"
+  ],
+  "mappings": [
+    {
+      "joint_id": "fixture_a",
+      "urdf_joint_name": "fake_urdf_joint",
+      "source_joint_name": "mock_joint",
+      "sign": 1,
+      "scale_to_rad": 1,
+      "offset_rad": 0
+    }
+  ]
+}
